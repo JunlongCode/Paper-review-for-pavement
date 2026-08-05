@@ -1,4 +1,4 @@
-# Pavement surface distress detection based on deep learning: A systematic review
+# Deep Learning in Automated Pavement Surface Distress Assessment: A Systematic Survey
 Papers related to pavement surface distress detection from 01/01/2020 to 12/31/2025, including:
 - Open-source datasets
 - Label tools
@@ -26,7 +26,7 @@ Papers related to pavement surface distress detection from 01/01/2020 to 12/31/2
 
 ## Interactive review website
 
-**[Open the interactive review website](https://pavement-ai-review.junlongliu20.chatgpt.site)**
+**[Open the interactive review website built with ChatGPT](https://pavement-ai-review.junlongliu20.chatgpt.site)**
 
 
 ## Open-source datasets
