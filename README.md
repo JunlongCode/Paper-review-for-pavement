@@ -24,6 +24,24 @@ Papers related to pavement surface distress detection from 01/01/2020 to 12/31/2
 - Inference acceleration
 
 
+## Interactive review website
+
+This repository also includes an interactive website for exploring the review,
+its evidence base, and the accompanying figures. The application source lives
+in `app/`, the structured review data is in `app/resources.json`, and the
+visual assets are in `public/figures/`.
+
+Node.js `>=22.13.0` is required. To run the website locally:
+
+```bash
+npm install
+npm run dev
+```
+
+Then open `http://localhost:3000`. Use `npm run build` for a production build
+and `npm test` to run the rendered-page checks.
+
+
 ## Open-source datasets
 - RDD
 [Github](https://github.com/sekilab/RoadDamageDetector) [Link](https://data.mendeley.com/datasets/27c8pwsd6v/4)
