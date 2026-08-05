@@ -475,8 +475,8 @@ export default function Home() {
         </div>
         <div className="about-copy">
           <p>{t(
-            "A systematic, end-to-end synthesis of deep learning for pavement condition assessment, authored by researchers at Oklahoma State University, Hunan University, and the Federal Highway Administration.",
-            "一项针对路面状况评估深度学习技术的系统性、端到端综述，由俄克拉荷马州立大学、湖南大学与美国联邦公路管理局研究人员共同完成。",
+            "A systematic, end-to-end synthesis of deep learning for pavement condition assessment, authored by researchers at Oklahoma State University and the Federal Highway Administration.",
+            "一项针对路面状况评估深度学习技术的系统性、端到端综述，由俄克拉荷马州立大学与美国联邦公路管理局研究人员共同完成。",
           )}</p>
           <p className="authors">Junlong Liu · Kundan Parajulee · Yiyang Zhou · Xinyang Du · Yiming Yang · Joshua Qiang Li · Amir Golalipour</p>
           <div className="about-actions">
